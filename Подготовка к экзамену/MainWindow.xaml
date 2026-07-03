@@ -7,6 +7,53 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="6*"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
 
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+
+        <DataGrid Margin="5" Name="d">
+            <DataGrid.Columns>
+                <DataGridTextColumn Binding="{Binding ID}"/>
+                <DataGridTextColumn Binding="{Binding Name}"/>
+                <DataGridTextColumn Binding="{Binding Publisher}"/>
+                <DataGridTextColumn Binding="{Binding YearPublished}"/>
+                <DataGridTextColumn Binding="{Binding TotalCopies}"/>
+                <DataGridCheckBoxColumn Binding="{Binding DostypnoDlyaVudachi}"/>
+                <DataGridTextColumn Binding="{Binding AuthorID}"/>
+            </DataGrid.Columns>
+            
+        </DataGrid>
+
+        <StackPanel Grid.Column="1" Grid.Row="0">
+            <Label Content="Name"/>
+            <TextBox Name="NameText" Margin="5, -5,5,0"/>
+            <Label Content="Publisher"/>
+            <TextBox Name="PublisherText" Margin="5, -5,5,0"/>
+            <Label Content="YearPublished"/>
+            <TextBox Name="YearPublishedText" Margin="5, -5,5,0"/>
+            <Label Content="TotalCopies"/>
+            <TextBox Name="TotalCopiesText" Margin="5, -5,5,0"/>
+            <Label Content="DostypnoDlyaVudachi"/>
+            <CheckBox Name="DostypnoDlyaVudachiText" Margin="5, -5,5,0"/>
+            <Label Content="AuthorID"/>
+            <TextBox Name="AuthorIDText" Margin="5, -5,5,0"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Grid.Row="1" Grid.Column="1">
+            <Button Name="dobavit" Content="dobavit" Margin="15" Width="70" Height="24" Click="dobavit_Click"/>
+            <Button Name="delete" Content="delete" Margin="15" Width="70" Height="24" Click="delete_Click"/>
+            <Button Name="EDIT" Content="edit" Margin="15" Width="70" Height="24" Click="EDIT_Click"/>
+        </StackPanel>
+
+        <StackPanel Grid.Column="0" Grid.Row="1">
+            <TextBox Name="FiltrZnach" Margin="5, 5,5,0"/>
+            <Button Name="filtr" Content="Filtr" Margin="10" Click="filtr_Click" Width="281"/>
+        </StackPanel>
     </Grid>
 </Window>
