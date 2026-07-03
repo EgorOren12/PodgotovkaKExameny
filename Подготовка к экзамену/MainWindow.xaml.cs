@@ -79,6 +79,7 @@ namespace Подготовка_к_экзамену
                 };
                 db.Books.Add(bookes);
                 db.SaveChanges();
+                LoadData();
             }
             catch (Exception ex)
             {
@@ -98,6 +99,7 @@ namespace Подготовка_к_экзамену
             {
                 db.Books.Remove(selected);
                 db.SaveChanges();
+                LoadData();
             }
 
             catch (Exception ex)
@@ -157,6 +159,7 @@ namespace Подготовка_к_экзамену
                 selected.AuthorID = Convert.ToInt32(AuthorIDText.Text);
 
                 db.SaveChanges();
+                LoadData();
             }
             catch (Exception ex)
             {
@@ -168,7 +171,7 @@ namespace Подготовка_к_экзамену
         {
             var author = (from a in db.Books where a.Publisher == FiltrZnach.Text select a).ToList();
             d.ItemsSource = author;
-            LoadData();
+            
         }
     }
 }

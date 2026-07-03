@@ -19,13 +19,13 @@
 
         <DataGrid Margin="5" Name="d" AutoGenerateColumns="False">
             <DataGrid.Columns>
-                <DataGridTextColumn Binding="{Binding ID}"/>
-                <DataGridTextColumn Binding="{Binding Name}"/>
-                <DataGridTextColumn Binding="{Binding Publisher}"/>
-                <DataGridTextColumn Binding="{Binding YearPublished}"/>
-                <DataGridTextColumn Binding="{Binding TotalCopies}"/>
-                <DataGridCheckBoxColumn Binding="{Binding DostypnoDlyaVudachi}"/>
-                <DataGridTextColumn Binding="{Binding AuthorID}"/>
+                <DataGridTextColumn Header ="1" Binding="{Binding ID}"/>
+                <DataGridTextColumn  Header ="2" Binding="{Binding Name}"/>
+                <DataGridTextColumn  Header ="3" Binding="{Binding Publisher}"/>
+                <DataGridTextColumn  Header ="4" Binding="{Binding YearPublished}"/>
+                <DataGridTextColumn  Header ="5" Binding="{Binding TotalCopies}"/>
+                <DataGridCheckBoxColumn  Header ="6" Binding="{Binding DostypnoDlyaVudachi}"/>
+                <DataGridTextColumn  Header ="7" Binding="{Binding AuthorID}"/>
             </DataGrid.Columns>
             
         </DataGrid>
